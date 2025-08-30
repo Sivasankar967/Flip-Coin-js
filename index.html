@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coin Flip</title>
+</head>
+<body> 
+    <h3>Flip Coin</h3>
+    <div style="background-color: blue; width: 400px; display: flex; " id="coin-container">
+        <img id="coin" src="resources/heads.svg">
+    </div>
+    <button id="rotatecoin">Random</button>
+
+    <script>
+   document.getElementById("rotatecoin").addEventListener("click",function(){
+    const coin= document.getElementById("coin")
+    const ishead= Math.random() <0.5
+    coin.src = ishead ?"resources/heads.svg" :"resources/Tails.svg"
+   })
+    </script>
+</body>
+</html>
+ 
